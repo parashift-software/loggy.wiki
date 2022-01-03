@@ -12,15 +12,15 @@ Interaction with Loggy environments
 
 * ### add
 
-   ### Description:
+   #### Description:
 
    Add a loggy environment.
    
-   ## Synopsis:
+   #### Synopsis:
 
    `loggy  environments add <name> <destination-arn> <iam-role-arn>`
 
-   ## Parameters
+   #### Parameters
 
    name (sring)
 
