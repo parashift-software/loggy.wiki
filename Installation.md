@@ -1,7 +1,3 @@
-# Loggy
-
-AWS LogGroup-Kinesis Subscription Manager (CLI Tool)
-
 ## Initial AWS Setup
 
 Loggy uses DynamoDB tables in AWS to store shared configurations for your organization.
