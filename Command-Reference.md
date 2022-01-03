@@ -1,19 +1,41 @@
-## Environments Command
+# Environments Command
 
-### Description:
+## Description:
 
 Interaction with Loggy environments
 
-### Synopsis:
+## Synopsis:
 
 `loggy environments <subcommand> [parameters]`
 
-### Available Commands:
+## Available Commands:
 
-* add
+* ### add
 
-* list
-* delete
+   ### Description:
+
+   Add a loggy environment.
+   
+   ## Synopsis:
+
+   `loggy  environments add <name> <destination-arn> <iam-role-arn>`
+
+   ## Parameters
+
+   name (sring)
+
+   > The name of the loggy environment
+
+   destination-arn (string)
+
+   > The Amazon Resource Name(ARN) for the AWS Kinesis log stream
+
+   iam-role-arn
+
+   > The Amazon Resource Name(ARN) for the IAM role the environment will use
+
+* ### list
+* ### delete
 
 
 
