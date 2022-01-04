@@ -62,3 +62,12 @@ Interaction with Loggy environments
 
 ***
 
+# Audit Command
+
+## Description:
+
+Assign environments log streams and roles
+
+## Synopsis:
+
+`loggy audit`
