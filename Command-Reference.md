@@ -46,10 +46,19 @@ Interaction with Loggy environments
 
 * ### delete
 
+   #### Description:
 
+   Deletes a loggy environment.
+   
+   #### Synopsis:
 
+   `loggy  environments delete <name>`
 
+   #### Parameters
 
+   name (sring)
+
+   > The name of the loggy environment
 
 ***
 
