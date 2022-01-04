@@ -35,6 +35,15 @@ Interaction with Loggy environments
    > The Amazon Resource Name(ARN) for the IAM role the environment will use
 
 * ### list
+
+   #### Description:
+
+   List all loggy environments.
+   
+   #### Synopsis:
+
+   `loggy  environments list`
+
 * ### delete
 
 
